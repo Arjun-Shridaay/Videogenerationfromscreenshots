@@ -1,0 +1,50 @@
+{
+  "title": "Packowiz Cold Brew 10s",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "scenes": [
+    {
+      "id": "01",
+      "shot": "shots/1.jpg",
+      "spoken_text": "Stop wasting hours building box dielines from scratch.",
+      "caption_text": "Custom Packaging in Seconds",
+      "motion": "fade",
+      "pad_sec": 0.05
+    },
+    {
+      "id": "02",
+      "shot": "shots/2.jpg",
+      "spoken_text": "Pick your style and enter your exact dimensions.",
+      "caption_text": "100% Customizable Sizes",
+      "motion": "slide_left",
+      "pad_sec": 0.05
+    },
+    {
+      "id": "03",
+      "shot": "shots/3.jpg",
+      "spoken_text": "Drop in your artwork and adjust your bleed...",
+      "caption_text": "Instant Artwork Mapping",
+      "motion": "fade",
+      "pad_sec": 0.05
+    },
+    {
+      "id": "04",
+      "shot": "shots/4.jpg",
+      "spoken_text": "...and preview it in full 3D instantly.",
+      "caption_text": "Real-Time 3D Preview",
+      "motion": "pop",
+      "pad_sec": 0.05
+    },
+    {
+      "id": "05",
+      "shot": "shots/4.jpg",
+      "spoken_text": "Try at Pack-oh-wiz dot com.",
+      "caption_text": "Try at Packowiz.com",
+      "motion": "fade",
+      "pad_sec": 0.3
+    }
+  ]
+}

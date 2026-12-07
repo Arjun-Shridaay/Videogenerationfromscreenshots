@@ -1,0 +1,38 @@
+{
+  "title": "Packowiz Snack Pouch Reel",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+18%",
+  "scenes": [
+    {
+      "id": "01",
+      "shot": "1.png",
+      "text": "Wrong seal or size on a chips pouch? Leaks are guaranteed!",
+      "motion": "zoom_in",
+      "pad_sec": 0.1
+    },
+    {
+      "id": "02",
+      "shot": "2.png",
+      "text": "Set the exact width, height, end seal, and fin seal—right on Pakoviz.",
+      "motion": "slide_up",
+      "pad_sec": 0.1
+    },
+    {
+      "id": "03",
+      "shot": "3.png",
+      "text": "Upload your artwork... and check the live 3D pouch and dieline!",
+      "motion": "slide_left",
+      "pad_sec": 0.1
+    },
+    {
+      "id": "04",
+      "shot": "4.png",
+      "text": "Try it now at pakoviz.com.",
+      "motion": "fade",
+      "pad_sec": 1.2
+    }
+  ]
+}

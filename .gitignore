@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+remotion-app/node_modules/
+projects/*/build/
+projects/*/output.mp4
